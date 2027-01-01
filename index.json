@@ -94,6 +94,7 @@
     "cloudy-h-webapps-desk": "31a5fc397af3ff3d91d9fbc7c101c20ccdb59256",
     "cloudy-h-webapps-mob": "8c18b23a06f3d45e9b4f4a60ac74bf869c2b16f0",
     "diegonmarcos.github.io": "aa87b35c0c1da7283f2f170a0197c2f26f049014",
+    "lib-chronos": "55ed9ea43be7db8cbf968805c9b65a1788062e2b",
     "profile": "859151a0ffe77df8dbe34d1df2549f3d4ef68e5c",
     "projects-pub-all": "9bd2d6656390fb1af43e72c29896ae45b24e86d9"
   },
@@ -1045,6 +1046,22 @@
     {
       "repo": "Projects-endeavours",
       "path": "a_Companies/stark/dist/index.html"
+    },
+    {
+      "repo": "lib-chronos",
+      "path": "3.Projects/3.0.Chronos/index.html"
+    },
+    {
+      "repo": "lib-chronos",
+      "path": "3.Projects/3.1.Sacred-geo/index.html"
+    },
+    {
+      "repo": "lib-chronos",
+      "path": "README.html"
+    },
+    {
+      "repo": "lib-chronos",
+      "path": "index.html"
     },
     {
       "repo": "projects-pub-all",
