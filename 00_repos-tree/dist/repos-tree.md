@@ -1,12 +1,12 @@
 ---
 title: Repos tree
 generated_by: gen-registry.js
-repos: 24
+repos: 25
 hubs: 8
 groups: 9
-public: 23
+public: 24
 private: 1
-html: 16
+html: 17
 lfs: 0
 code: 8
 tags: [hub, repos-tree]
@@ -21,7 +21,7 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
 
 ## Tree
 
-### Full list (24 repos)
+### Full list (25 repos)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -47,16 +47,17 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
   - 📁 **4.HardTech/** · HardTech (4): hub HardTech-___ and its members. HardTech: deep science projects and CAD / simulation tools.
     - **[[HardTech-___]]** · 🌐 public · 💻 code
       - [[HardTech-DeepXTech]] · 🌐 public · DeepXTech · 🌐 HTML
-  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours, lab tools and DuckPeng.
+  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours and lab tools.
     - **[[Projects-___]]** · 🌐 public · 💻 code
+      - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
-      - [[Projects-Library-KG]] · 🌐 public · Library-KG · 🌐 HTML
+      - [[projects-pub-all]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
     - [[diegonmarcos]] · 🌐 public · Profile · 🌐 HTML
     - [[diegonmarcos.github.io]] · 🌐 public · Pages · 🌐 HTML
 
-### HTML repos (16)
+### HTML repos (17)
 
 - **[[_git-repos-master]]** · 🌐 public · Repos · 💻 code
   - 📁 **1.1.Cloudy/** · Cloudy (1.1): hub cloudy-___ and its members. The cloudy project: fleet infrastructure, services, devices, data and docs.
@@ -82,10 +83,11 @@ Every repo has a `kind`: `html` (a front/web page repo, mounted in `_front-html_
   - 📁 **4.HardTech/** · HardTech (4): hub HardTech-___ and its members. HardTech: deep science projects and CAD / simulation tools.
     - **[[HardTech-___]]** · 🌐 public · 💻 code
       - [[HardTech-DeepXTech]] · 🌐 public · DeepXTech · 🌐 HTML
-  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours, lab tools and DuckPeng.
+  - 📁 **6.Projects/** · Projects (6): hub Projects-___ and its members. Projects (formerly Front): endeavours and lab tools.
     - **[[Projects-___]]** · 🌐 public · 💻 code
+      - [[lib-chronos]] · 🌐 public · Library-KG · 🌐 HTML
       - [[Projects-endeavours]] · 🌐 public · Endeavours · 🌐 HTML
-      - [[Projects-Library-KG]] · 🌐 public · Library-KG · 🌐 HTML
+      - [[projects-pub-all]] · 🌐 public · Endeavours · 🌐 HTML
   - 📁 **7.Others/** · Others (7): no hub. Loose GitHub repos with no project hub (profile README, GitHub Pages site).
     - [[_front-html___]] · 🌐 public · Pages · 🌐 HTML
     - [[diegonmarcos]] · 🌐 public · Profile · 🌐 HTML
@@ -109,10 +111,10 @@ _none_
 | [[cloud-me-pub-___]] | `1.2.1.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Cloud-Me-Pub hub: index of the public cloud-me family |
 | [[cloud-me-pub-profiles-___]] | `1.2.1.1.0` | code | no | no | 🌐 public | Cloud-Me | Shell | Front group b_Profiles (split from front-projects, #1072) |
 | [[cloud-me-pub-profiles-_lnktree]] | `1.2.1.1.1` | html | yes | no | 🌐 public | Cloud-Me | JavaScript | Linktree site (split from Me-Profiles) |
-| [[cloud-me-pub-profiles-leaf.y]] | `1.2.1.1.2` | html | yes | no | 🌐 public | Cloud-Me | HTML | Leaf.y — company site |
-| [[cloud-me-pub-profiles-nexus.z]] | `1.2.1.1.3` | html | yes | no | 🌐 public | Cloud-Me | HTML | Nexus.z — company site |
+| [[cloud-me-pub-profiles-leaf.y]] | `1.2.1.1.2` | html | yes | no | 🌐 public | Cloud-Me | Shell | Leaf.y — company site |
+| [[cloud-me-pub-profiles-nexus.z]] | `1.2.1.1.3` | html | yes | no | 🌐 public | Cloud-Me | Shell | Nexus.z — company site |
 | [[cloud-me-pub-profiles-prf-prs]] | `1.2.1.1.4` | html | yes | no | 🌐 public | Cloud-Me | JavaScript | Professional and personal profiles (split from Me-Profiles) |
-| [[cloud-me-pub-profiles-stark.x]] | `1.2.1.1.5` | html | yes | no | 🌐 public | Cloud-Me | TypeScript | Stark.x — company site |
+| [[cloud-me-pub-profiles-stark.x]] | `1.2.1.1.5` | html | yes | no | 🌐 public | Cloud-Me | Shell | Stark.x — company site |
 | [[CG-___]] | `2.0` | code | no | no | 🌐 public | — | Shell | CG — master index of the CG-* repos (circus, galaxy, galaxy-gaia, unity, voxel-rust) |
 | [[CG-circus]] | `2.2.4.1` | html | yes | no | 🌐 public | Zirkus | JavaScript | Front group c_Circus (split from front-projects, #1072) |
 | [[CG-galaxy]] | `2.1.1.1` | html | yes | no | 🌐 public | Galaxy | JavaScript | Front group b_Projects (split from front-projects, #1072) |
@@ -120,8 +122,9 @@ _none_
 | [[HardTech-___]] | `4.0` | code | no | no | 🌐 public | — | Shell | DeepSc — hub: deep science (StarkX, X) |
 | [[HardTech-DeepXTech]] | `4.2.1.1` | html | yes | no | 🌐 public | DeepXTech | Shell | DeepSc-X — deep science projects |
 | [[Projects-___]] | `6.0` | code | no | no | 🌐 public | — | Shell | Registry index for the front-* repo family (front-master, mirrors cloud-master) |
+| [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
-| [[Projects-Library-KG]] | `6.3.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
+| [[projects-pub-all]] | `6.1.1.2` | html | yes | no | 🌐 public | Endeavours | JavaScript | Public front projects, one per {name-site}/dist/, deployed to GitHub Pages |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
 | [[diegonmarcos.github.io]] | `7.2.1.1` | html | yes | no | 🌐 public | Pages | TypeScript | Does Ducks lives in the north pole with bears or south with Penguins?  |
@@ -133,16 +136,17 @@ _none_
 | [[cloudy-h-webapps-desk]] | `1.1.4.2` | html | yes | no | 🌐 public | Cloudy | HTML | Front group c_Suite (split from front-projects, #1072) |
 | [[cloudy-h-webapps-mob]] | `1.1.4.1` | html | yes | no | 🌐 public | Cloudy | TypeScript | Cloud web apps: per-app independent sites with a shared top nav |
 | [[cloud-me-pub-profiles-_lnktree]] | `1.2.1.1.1` | html | yes | no | 🌐 public | Cloud-Me | JavaScript | Linktree site (split from Me-Profiles) |
-| [[cloud-me-pub-profiles-leaf.y]] | `1.2.1.1.2` | html | yes | no | 🌐 public | Cloud-Me | HTML | Leaf.y — company site |
-| [[cloud-me-pub-profiles-nexus.z]] | `1.2.1.1.3` | html | yes | no | 🌐 public | Cloud-Me | HTML | Nexus.z — company site |
+| [[cloud-me-pub-profiles-leaf.y]] | `1.2.1.1.2` | html | yes | no | 🌐 public | Cloud-Me | Shell | Leaf.y — company site |
+| [[cloud-me-pub-profiles-nexus.z]] | `1.2.1.1.3` | html | yes | no | 🌐 public | Cloud-Me | Shell | Nexus.z — company site |
 | [[cloud-me-pub-profiles-prf-prs]] | `1.2.1.1.4` | html | yes | no | 🌐 public | Cloud-Me | JavaScript | Professional and personal profiles (split from Me-Profiles) |
-| [[cloud-me-pub-profiles-stark.x]] | `1.2.1.1.5` | html | yes | no | 🌐 public | Cloud-Me | TypeScript | Stark.x — company site |
+| [[cloud-me-pub-profiles-stark.x]] | `1.2.1.1.5` | html | yes | no | 🌐 public | Cloud-Me | Shell | Stark.x — company site |
 | [[CG-circus]] | `2.2.4.1` | html | yes | no | 🌐 public | Zirkus | JavaScript | Front group c_Circus (split from front-projects, #1072) |
 | [[CG-galaxy]] | `2.1.1.1` | html | yes | no | 🌐 public | Galaxy | JavaScript | Front group b_Projects (split from front-projects, #1072) |
 | [[CG-galaxy-gaia]] | `2.1.1.2` | html | yes | no | 🔒 private | Galaxy | Python | front-galaxy-gaia |
 | [[HardTech-DeepXTech]] | `4.2.1.1` | html | yes | no | 🌐 public | DeepXTech | Shell | DeepSc-X — deep science projects |
+| [[lib-chronos]] | `6.2.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
 | [[Projects-endeavours]] | `6.1.1.1` | html | yes | no | 🌐 public | Endeavours | JavaScript | Front group a_Companies (split from front-projects, #1072) |
-| [[Projects-Library-KG]] | `6.3.1.1` | html | yes | no | 🌐 public | Library-KG | HTML | Chronos: interactive simulators of cycles across scales - circadian, Earth, Milky Way and quantum. |
+| [[projects-pub-all]] | `6.1.1.2` | html | yes | no | 🌐 public | Endeavours | JavaScript | Public front projects, one per {name-site}/dist/, deployed to GitHub Pages |
 | [[_front-html___]] | `7.2.1.2` | html | yes | no | 🌐 public | Pages | HTML | Hub of every GitHub Pages site: diegonmarcos.github.io, the profile repo and a declarative pages.json generated from the GitHub API |
 | [[diegonmarcos]] | `7.1.1.1` | html | yes | no | 🌐 public | Profile | TypeScript | GitHub Landpage |
 | [[diegonmarcos.github.io]] | `7.2.1.1` | html | yes | no | 🌐 public | Pages | TypeScript | Does Ducks lives in the north pole with bears or south with Penguins?  |
@@ -182,8 +186,9 @@ graph LR
   n_HardTech_DeepXTech["HardTech-DeepXTech"]
   n_group_6_Projects["6.Projects/"]
   n_Projects____["Projects-___"]
+  n_lib_chronos["lib-chronos"]
   n_Projects_endeavours["Projects-endeavours"]
-  n_Projects_Library_KG["Projects-Library-KG"]
+  n_projects_pub_all["projects-pub-all"]
   n_group_7_Others["7.Others/"]
   n__front_html___["_front-html___"]
   n_diegonmarcos["diegonmarcos"]
@@ -213,8 +218,9 @@ graph LR
   n_HardTech____ --> n_HardTech_DeepXTech
   n__git_repos_master --> n_group_6_Projects
   n_group_6_Projects --> n_Projects____
+  n_Projects____ --> n_lib_chronos
   n_Projects____ --> n_Projects_endeavours
-  n_Projects____ --> n_Projects_Library_KG
+  n_Projects____ --> n_projects_pub_all
   n__git_repos_master --> n_group_7_Others
   n_group_7_Others --> n__front_html___
   n_group_7_Others --> n_diegonmarcos

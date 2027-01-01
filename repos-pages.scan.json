@@ -38,13 +38,14 @@
         "b__PERSONAL",
         "c__Tools",
         "cloud-webapps",
+        "cloud-webapps/WebApps-Static",
+        "cloud-webapps/WebApps-Wasm",
         "cloud-webapps/_dotfiles",
         "cloud-webapps/_shared",
         "cloud-webapps/data",
         "cloud-webapps/packages",
         "cloud-webapps/scripts",
         "cloud-webapps/services",
-        "cloud-webapps/sites",
         "cloud-webapps/tests",
         "e-Root",
         "e-Root/0.spec",
@@ -65,6 +66,7 @@
         "1_workflows/dist",
         "1_workflows/src",
         "_dotfiles",
+        "_dotfiles/apps",
         "_dotfiles/readme",
         "dist",
         "ghrc",
@@ -100,6 +102,7 @@
         "_dotfiles/apps",
         "_dotfiles/readme",
         "dist",
+        "dist/scripts",
         "dist/styles",
         "public",
         "public/uzumaki-3d",
@@ -108,7 +111,8 @@
         "src/scripts",
         "src/shaders",
         "src/styles",
-        "src/typescript"
+        "src/typescript",
+        "tests"
       ],
       "cnames": {}
     },
@@ -131,7 +135,8 @@
         "src/views",
         "src_static",
         "src_static/scss",
-        "src_static/typescript"
+        "src_static/typescript",
+        "tests"
       ],
       "cnames": {}
     },
@@ -142,13 +147,15 @@
         "_dotfiles/apps",
         "_dotfiles/readme",
         "dist",
+        "dist/scripts",
         "dist/styles",
         "src",
         "src/data",
         "src/scripts",
         "src/shaders",
         "src/styles",
-        "src/typescript"
+        "src/typescript",
+        "tests"
       ],
       "cnames": {}
     },
@@ -165,7 +172,8 @@
         "b_Profiles/mySocials",
         "b_Profiles/myprofile",
         "c_Circus",
-        "c_Circus/myAstro"
+        "c_Circus/myAstro",
+        "c_Circus/pakriti"
       ],
       "cnames": {}
     },
@@ -200,7 +208,10 @@
         "b_Projects",
         "b_Projects/galaxy",
         "b_Projects/galaxy-earth",
-        "b_Projects/galaxy-x1"
+        "b_Projects/galaxy-x1",
+        "worlds",
+        "worlds/imported",
+        "worlds/test"
       ],
       "cnames": {}
     },
@@ -232,15 +243,42 @@
       ],
       "cnames": {}
     },
-    "cloudy-h-webapps": {
-      "error": "unreadable (renamed or private)"
-    },
-    "cloudy-h-webapps-2": {
-      "error": "unreadable (renamed or private)"
-    },
     "cloudy-h-webapps-mob": {
       "dirs": [
         "0_hub",
+        "WebApps-Static",
+        "WebApps-Static/cloud-search",
+        "WebApps-Static/cloudy-webapps",
+        "WebApps-Wasm",
+        "WebApps-Wasm/capital-stack-finterminal",
+        "WebApps-Wasm/cg-omniverse",
+        "WebApps-Wasm/cg-zirkusverse",
+        "WebApps-Wasm/cloud-browser",
+        "WebApps-Wasm/cloud-c3",
+        "WebApps-Wasm/cloud-c3-webserver",
+        "WebApps-Wasm/cloud-calc",
+        "WebApps-Wasm/cloud-camera",
+        "WebApps-Wasm/cloud-canvas",
+        "WebApps-Wasm/cloud-contacts",
+        "WebApps-Wasm/cloud-drive",
+        "WebApps-Wasm/cloud-inbox",
+        "WebApps-Wasm/cloud-mail",
+        "WebApps-Wasm/cloud-me",
+        "WebApps-Wasm/cloud-media-center",
+        "WebApps-Wasm/cloud-myterminal",
+        "WebApps-Wasm/cloud-nav",
+        "WebApps-Wasm/cloud-news",
+        "WebApps-Wasm/cloud-search",
+        "WebApps-Wasm/cloud-shopping",
+        "WebApps-Wasm/cloud-store",
+        "WebApps-Wasm/cloud-tasks",
+        "WebApps-Wasm/cloud-terminal-nix",
+        "WebApps-Wasm/cloud-terminal-termux",
+        "WebApps-Wasm/cloud-tools-small-llms",
+        "WebApps-Wasm/cloud-wallet",
+        "WebApps-Wasm/cloud-wiki",
+        "WebApps-Wasm/hardtech-biomed",
+        "WebApps-Wasm/hardtech-cad",
         "_dotfiles",
         "_dotfiles/apps",
         "_dotfiles/readme",
@@ -248,14 +286,16 @@
         "_shared/dist",
         "data",
         "packages",
-        "packages/c3-data",
         "packages/cloudy-ui",
         "scripts",
         "scripts/fixtures",
         "scripts/lib",
+        "scripts/lint",
         "services",
         "services/agents-tmp-reaper",
         "services/alerts-api",
+        "services/am-api",
+        "services/antigravity",
         "services/auth-broker",
         "services/auth-broker-go",
         "services/authelia",
@@ -263,6 +303,7 @@
         "services/backup-bup",
         "services/c3-execd",
         "services/c3-infra-api",
+        "services/c3-ml-routing-api",
         "services/c3-public-api",
         "services/c3-public-go-api",
         "services/c3-services-api",
@@ -283,6 +324,7 @@
         "services/cloud-cgc-pub-mcp",
         "services/cloud-drive-mcp",
         "services/cloud-infra-mcp",
+        "services/cloud-mail-intel-api",
         "services/cloud-mail-mcp",
         "services/cloud-mattermost-mcp",
         "services/cloud-me-api",
@@ -305,6 +347,7 @@
         "services/cloudy-ai-tokens-api",
         "services/cloudy-ai-tokens-go-api",
         "services/cloudy-all-api",
+        "services/cloudy-all-go-api",
         "services/cloudy-all-go-mcp",
         "services/cloudy-all-mcp",
         "services/cloudy-apps-communication-mcp",
@@ -341,6 +384,7 @@
         "services/hermes-agent",
         "services/hickory-dns",
         "services/http-to-smtp-proxy-api",
+        "services/idle-waker",
         "services/introspect-proxy",
         "services/introspect-proxy-go",
         "services/jev-sidecar",
@@ -353,9 +397,16 @@
         "services/matomo",
         "services/matrix-continuwuity",
         "services/matrix-element",
+        "services/matrix-mautrix-instagram",
+        "services/matrix-mautrix-messenger",
+        "services/matrix-mautrix-signal",
         "services/matrix-mautrix-whatsapp",
         "services/mcp-oauth",
         "services/mcp-oauth-go",
+        "services/mesh-v6-shim",
+        "services/mesh-v6-shim-analytics",
+        "services/mesh-v6-shim-mail",
+        "services/motis-api",
         "services/my-ai-api",
         "services/my-ai_claude-api",
         "services/news-gdelt",
@@ -382,12 +433,8 @@
         "services/wireguard-mesh-ws-tunnel",
         "services/wireguard-public",
         "services/zap",
-        "sites",
-        "sites/cloudy-c3",
-        "sites/cloudy-webapps",
         "tests",
-        "tests/e2e",
-        "tests/visual"
+        "tests/e2e"
       ],
       "cnames": {}
     },
@@ -398,8 +445,6 @@
         "_dotfiles/apps",
         "_dotfiles/readme",
         "a_Portals",
-        "a_Portals/cloud",
-        "a_Portals/cloud-superapp",
         "a_Portals/cloud-web",
         "c_Suite",
         "c_Suite/grist",
@@ -413,35 +458,12 @@
         "c_Suite/mymaps-maps",
         "c_Suite/mymaps-navigation",
         "c_Suite/suite",
-        "c_Suite/tldraw",
-        "desktop",
-        "desktop/scripts",
-        "desktop/sites",
-        "desktop/tests"
+        "c_Suite/tldraw"
       ],
       "cnames": {
         "c_Suite/mymail/dist/CNAME": "mail.diegonmarcos.com",
         "c_Suite/mymail/src/CNAME": "mail.diegonmarcos.com"
       }
-    },
-    "Projects-Library-KG": {
-      "dirs": [
-        "1.Modern-science",
-        "1.Modern-science/1.0.Science",
-        "1.Modern-science/1.1.Humanities",
-        "1.Modern-science/1.2.Arts",
-        "1.Modern-science/1.3.Explore",
-        "2.Arcanum-science",
-        "2.Arcanum-science/2.0.Architecture-of-sacred-sciences",
-        "2.Arcanum-science/2.1.Magic-and-grimoires",
-        "2.Arcanum-science/2.2.Esoteric-schools-and-traditions",
-        "3.Projects",
-        "3.Projects/3.0.Chronos",
-        "3.Projects/3.1.Sacred-geo",
-        "tools",
-        "tools/__pycache__"
-      ],
-      "cnames": {}
     },
     "HardTech-DeepXTech": {
       "dirs": [
@@ -461,12 +483,35 @@
         "_dotfiles/apps",
         "_dotfiles/readme",
         "a_Companies",
-        "a_Companies/Warehouse"
+        "a_Companies/Warehouse",
+        "a_Companies/creativelab-sauna",
+        "a_Companies/education-sustainability",
+        "a_Companies/kombuchaspirits",
+        "a_Companies/terrariumsai",
+        "a_Companies/wellness-retreats"
       ],
       "cnames": {}
     },
-    "Projects-labtools": {
-      "error": "unreadable (renamed or private)"
+    "lib-chronos": {
+      "dirs": [
+        "1.Modern-science",
+        "1.Modern-science/1.0.Science",
+        "1.Modern-science/1.1.Humanities",
+        "1.Modern-science/1.2.Arts",
+        "1.Modern-science/1.3.Explore",
+        "2.Arcanum-science",
+        "2.Arcanum-science/2.0.Architecture-of-sacred-sciences",
+        "2.Arcanum-science/2.1.Magic-and-grimoires",
+        "2.Arcanum-science/2.2.Esoteric-schools-and-traditions",
+        "3.Projects",
+        "3.Projects/3.0.Chronos",
+        "3.Projects/3.1.Sacred-geo",
+        "_dotfiles",
+        "_dotfiles/apps",
+        "tools",
+        "tools/__pycache__"
+      ],
+      "cnames": {}
     },
     "projects-pub-all": {
       "dirs": [
@@ -562,6 +607,10 @@
       "name": "myphotos"
     },
     {
+      "src": "b_MyData/myheritage",
+      "name": "myheritage"
+    },
+    {
       "src": "b_MyData/myTrackers",
       "name": "myTrackers"
     },
@@ -576,6 +625,10 @@
     {
       "src": "c_Circus/myAstro",
       "name": "myAstro"
+    },
+    {
+      "src": "c_Circus/pakriti",
+      "name": "pakriti"
     },
     {
       "src": "c_Circus/carto",
@@ -630,6 +683,26 @@
       "name": "Warehouse"
     },
     {
+      "src": "a_Companies/terrariumsai",
+      "name": "terrariumsai"
+    },
+    {
+      "src": "a_Companies/kombuchaspirits",
+      "name": "kombuchaspirits"
+    },
+    {
+      "src": "a_Companies/wellness-retreats",
+      "name": "wellness-retreats"
+    },
+    {
+      "src": "a_Companies/creativelab-sauna",
+      "name": "creativelab-sauna"
+    },
+    {
+      "src": "a_Companies/education-sustainability",
+      "name": "education-sustainability"
+    },
+    {
       "src": "a_Companies/mqpm",
       "name": "mqpm"
     },
@@ -648,6 +721,18 @@
     {
       "src": "cloud-webapps/sites/cloudy-c3",
       "name": "cloudy-c3"
+    },
+    {
+      "src": "cloud-webapps/WebApps-Static/cloudy-webapps",
+      "name": "cloud-webapps"
+    },
+    {
+      "src": "cloud-webapps/WebApps-Static/cloudy-c3",
+      "name": "cloudy-c3"
+    },
+    {
+      "src": "cloud-webapps/WebApps-Static/cloud-search",
+      "name": "cloud-search"
     },
     {
       "src": "desktop/sites/cloudy-webdesktop",
@@ -706,20 +791,8 @@
     "api.diegonmarcos.com": [
       "api"
     ],
-    "cloud-account.diegonmarcos.com": [
-      "cloud-web"
-    ],
     "cloud-browser.diegonmarcos.com": [
       "cloud-web"
-    ],
-    "cloud-c3-morpheus.diegonmarcos.com": [
-      "c__Cloud"
-    ],
-    "cloud-c3-watchdog.diegonmarcos.com": [
-      "c__Cloud"
-    ],
-    "cloud-c3-watchtower.diegonmarcos.com": [
-      "c__Cloud"
     ],
     "cloud-c3.diegonmarcos.com": [
       "cloud-web"
@@ -730,17 +803,26 @@
     "cloud-camera.diegonmarcos.com": [
       "cloud-web"
     ],
-    "cloud-code.diegonmarcos.com": [
+    "cloud-canvas.diegonmarcos.com": [
+      "cloud-web"
+    ],
+    "cloud-contacts.diegonmarcos.com": [
       "cloud-web"
     ],
     "cloud-dialer.diegonmarcos.com": [
-      "cloud-web"
+      "c__Cloud"
     ],
     "cloud-drive.diegonmarcos.com": [
       "cloud-web"
     ],
+    "cloud-inbox.diegonmarcos.com": [
+      "cloud-web"
+    ],
     "cloud-keyboard.diegonmarcos.com": [
       "c__Cloud"
+    ],
+    "cloud-mail.diegonmarcos.com": [
+      "cloud-web"
     ],
     "cloud-me.diegonmarcos.com": [
       "cloud-web"
@@ -757,13 +839,13 @@
     "cloud-news.diegonmarcos.com": [
       "cloud-web"
     ],
-    "cloud-notes.diegonmarcos.com": [
-      "cloud-web"
-    ],
     "cloud-office.diegonmarcos.com": [
-      "cloud-web"
+      "c__Cloud"
     ],
     "cloud-search.diegonmarcos.com": [
+      "cloud-web"
+    ],
+    "cloud-shopping.diegonmarcos.com": [
       "cloud-web"
     ],
     "cloud-store.diegonmarcos.com": [
@@ -772,19 +854,22 @@
     "cloud-superapp.diegonmarcos.com": [
       "c__Cloud"
     ],
-    "cloud-terminal-nix.diegonmarcos.com": [
+    "cloud-superintel.diegonmarcos.com": [
       "c__Cloud"
     ],
+    "cloud-terminal-nix.diegonmarcos.com": [
+      "cloud-web"
+    ],
     "cloud-terminal-termux.diegonmarcos.com": [
-      "c__Cloud"
+      "cloud-web"
     ],
     "cloud-tools-small-llms.diegonmarcos.com": [
       "cloud-web"
     ],
-    "cloud-vault.diegonmarcos.com": [
+    "cloud-wallet.diegonmarcos.com": [
       "cloud-web"
     ],
-    "cloud-wallet.diegonmarcos.com": [
+    "cloud-wiki.diegonmarcos.com": [
       "cloud-web"
     ],
     "cloud.diegonmarcos.com": [
@@ -819,6 +904,9 @@
     ],
     "s3-photos.mesh.diegonmarcos.com": [
       "my-photos"
+    ],
+    "search.diegonmarcos.com": [
+      "cloud-search"
     ],
     "suite.diegonmarcos.com": [
       "suite"

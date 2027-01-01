@@ -31,8 +31,24 @@ jobs:
       - uses: actions/checkout@v4
         with:
           submodules: false
-      - name: Submodule set equals the declared html-repo list
+      - name: Fetch the git-repos-master submodule (the registry pin)
+        run: git submodule update --init --depth 1 git-repos-master
+      - name: Members and submodules equal the HTML repos of the pinned registry
         run: node scripts/gen-gitmodules.mjs --check
+      - name: Membership tests (with mutations)
+        run: node tests/test-membership.mjs
+  reality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: false
+      - name: Members equal the HTML repos of the live registry, and each public one still has HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          curl -fsS https://raw.githubusercontent.com/diegonmarcos/_git-repos-master/main/0_registry/repos.json -o "$RUNNER_TEMP/repos.json"
+          node scripts/gen-gitmodules.mjs --check --live --registry "$RUNNER_TEMP/repos.json"
   repos-pages:
     runs-on: ubuntu-latest
     steps:
